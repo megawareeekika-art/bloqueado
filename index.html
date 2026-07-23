@@ -37,6 +37,15 @@
         }
         .aviso strong { color: #f4f4f7; }
         .rodape { margin-top: 2rem; font-size: .82rem; color: #5a5a68; line-height: 1.6; }
+        .ip-box {
+            margin-top: 1.2rem; padding: .7rem 1rem; display: inline-block;
+            background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08);
+            border-radius: 10px; font-size: .88rem; color: #8a8a99;
+        }
+        .ip-box strong {
+            color: #f4f4f7; font-family: ui-monospace, Menlo, Consolas, monospace;
+            font-size: .95rem;
+        }
         @media (max-width: 480px) {
             .codigo { font-size: 3rem; }
             h1 { font-size: 1.25rem; }
@@ -60,10 +69,22 @@
             que não existem. Se você acredita que foi um <strong>engano</strong>,
             entre em contato com o suporte para pedir a liberação do seu acesso.
         </div>
+
+        <div class="ip-box">
+            Seu IP: <strong id="ip">carregando...</strong>
+        </div>
+
         <div class="rodape">
             Se você não reconhece esta atividade, pode ser que outra pessoa
             na sua rede tenha causado o bloqueio.
         </div>
     </div>
+
+    <script>
+    fetch('https://api.ipify.org?format=json')
+        .then(function (r) { return r.json(); })
+        .then(function (d) { document.getElementById('ip').textContent = d.ip; })
+        .catch(function () { document.getElementById('ip').textContent = 'não identificado'; });
+    </script>
 </body>
 </html>
