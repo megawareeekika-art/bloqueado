@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso bloqueado</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background:
+                radial-gradient(1100px 600px at 85% -10%, rgba(239,68,68,.10), transparent 60%),
+                radial-gradient(800px 500px at -5% 110%, rgba(239,68,68,.07), transparent 55%),
+                #0a0a12;
+            color: #f4f4f7;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            min-height: 100vh;
+            display: flex; align-items: center; justify-content: center;
+            text-align: center; padding: 1.5rem;
+        }
+        .caixa { max-width: 480px; width: 100%; }
+        .escudo {
+            width: 82px; height: 82px; margin: 0 auto 1.5rem; border-radius: 50%;
+            background: rgba(239,68,68,.12); border: 2px solid rgba(239,68,68,.35);
+            display: flex; align-items: center; justify-content: center;
+        }
+        .escudo svg { width: 38px; height: 38px; fill: #ef4444; }
+        .codigo {
+            font-size: 3.6rem; font-weight: 800; line-height: 1;
+            color: #ef4444; margin-bottom: .4rem; letter-spacing: -2px;
+        }
+        h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: .9rem; }
+        p { color: #8a8a99; font-size: 1rem; line-height: 1.65; margin-bottom: 1rem; }
+        .aviso {
+            background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08);
+            border-radius: 12px; padding: 1.1rem 1.3rem; margin: 1.8rem 0;
+            font-size: .95rem; color: #a8a8b8; line-height: 1.6;
+        }
+        .aviso strong { color: #f4f4f7; }
+        .rodape { margin-top: 2rem; font-size: .82rem; color: #5a5a68; line-height: 1.6; }
+        @media (max-width: 480px) {
+            .codigo { font-size: 3rem; }
+            h1 { font-size: 1.25rem; }
+            p, .aviso { font-size: .93rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="caixa">
+        <div class="escudo">
+            <svg viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+        </div>
+        <div class="codigo">403</div>
+        <h1>Acesso bloqueado</h1>
+        <p>
+            Seu acesso a este servidor foi bloqueado automaticamente pelo
+            sistema de segurança.
+        </p>
+        <div class="aviso">
+            Isso costuma acontecer após várias tentativas de acessar endereços
+            que não existem. Se você acredita que foi um <strong>engano</strong>,
+            entre em contato com o suporte para pedir a liberação do seu acesso.
+        </div>
+        <div class="rodape">
+            Se você não reconhece esta atividade, pode ser que outra pessoa
+            na sua rede tenha causado o bloqueio.
+        </div>
+    </div>
+</body>
+</html>
